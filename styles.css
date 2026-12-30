@@ -741,6 +741,11 @@ body {
   flex-wrap: wrap;
 }
 
+.download p.download__soon {
+  font-size: 15px;
+  margin: 20px auto 0;
+}
+
 .btn--light {
   background: var(--white);
   color: var(--damson);

@@ -146,7 +146,7 @@ When the app moves to open / public release, update:
 - Nav button → "Get the App"
 - Download h2 → "Now available on Android"
 - Both badge links → the Play Store URL above
-- iOS is not yet available (no Apple Developer account); add the App Store badge once live
+- iOS is announced as coming soon (2026-12-30), in the `.hero__note` and `.download__soon` lines of all three `index.html` files. When it is live on the App Store, replace both with the App Store badge, and update the Google Play-only wording in the help, privacy and terms pages
 
 ## No analytics, no cookies, no third parties
 
