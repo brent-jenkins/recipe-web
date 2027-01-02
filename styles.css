@@ -349,6 +349,7 @@ body {
 
 .hero__ctas {
   display: flex;
+  align-items: center;
   gap: 16px;
   flex-wrap: wrap;
 }
@@ -741,34 +742,17 @@ body {
   flex-wrap: wrap;
 }
 
-.download p.download__soon {
-  font-size: 15px;
-  margin: 20px auto 0;
-}
-
 .btn--light {
   background: var(--white);
   color: var(--damson);
 }
 .btn--light:hover { background: var(--stone); box-shadow: 0 8px 24px rgba(255,255,255,.25); }
 
-.store-badge {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  background: var(--ink);
-  color: var(--white);
-  text-decoration: none;
-  padding: 12px 24px;
-  border-radius: 14px;
-  transition: transform var(--transition), box-shadow var(--transition);
-  min-width: 160px;
-}
-.store-badge:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(58,27,47,.4); }
-.store-badge svg { width: 24px; height: 24px; flex-shrink: 0; }
-.store-badge div { text-align: left; }
-.store-badge small { display: block; font-size: 11px; opacity: .7; }
-.store-badge strong { display: block; font-size: 16px; font-weight: 600; }
+/* The stores' own artwork: never recolored, redrawn or animated. */
+.store-badge { display: block; border-radius: 9px; }
+.store-badge img { display: block; width: auto; height: 52px; }
+@media (max-width: 480px) { .store-badge img { height: 44px; } }
+@media (max-width: 340px) { .store-badge img { height: 40px; } } /* Apple's minimum */
 
 /* ============================================================
    FOOTER
@@ -880,7 +864,6 @@ body {
 
   .features__grid { grid-template-columns: 1fr; }
   .testimonials__grid { grid-template-columns: 1fr; }
-  .download__badges { flex-direction: column; align-items: center; }
 
   .hero__phone { display: none; }
 }

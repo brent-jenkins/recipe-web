@@ -146,7 +146,7 @@ When the app moves to open / public release, update:
 - Nav button → "Get the App"
 - Download h2 → "Now available on Android"
 - Both badge links → the Play Store URL above
-- iOS is announced as coming soon (2026-12-30), in the `.hero__note` and `.download__soon` lines of all three `index.html` files. When it is live on the App Store, replace both with the App Store badge, and update the Google Play-only wording in the help, privacy and terms pages
+- **On the App Store** (approved 2027-01-02): `https://apps.apple.com/app/damson-kitchen-recipe-book/id6854240314`, with no country in the path so each visitor gets their own storefront. The hero and the download band of all three `index.html` files show both stores' official badges (`assets/badges/`, per language, copied from Zayvori's site so nothing is requested from Apple or Google). Never redraw, recolor or animate them. The nav button goes to `#download`, where both are
 
 ## No analytics, no cookies, no third parties
 
